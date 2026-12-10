@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint ."
   },
   "dependencies": {
     "@emotion/is-prop-valid": "latest",
@@ -48,7 +48,7 @@
     "framer-motion": "latest",
     "input-otp": "1.4.1",
     "lucide-react": "^0.454.0",
-    "next": "15.2.4",
+    "next": "16.5.1",
     "next-themes": "^0.4.4",
     "react": "^19",
     "react-day-picker": "8.10.1",
@@ -61,14 +61,32 @@
     "tailwind-merge": "^2.5.5",
     "tailwindcss-animate": "^1.0.7",
     "vaul": "^0.9.6",
-    "zod": "^3.24.1"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "postcss": "^8",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.1",
+    "postcss": "8.5.34",
     "tailwindcss": "^3.4.17",
     "typescript": "^5"
+  },
+  "pnpm": {
+    "overrides": {
+      "postcss": "8.5.34",
+      "sharp": "0.35.6",
+      "browserslist": "4.29.6",
+      "brace-expansion": "5.1.4",
+      "nanoid": "6.0.2",
+      "cross-spawn": "8.0.0",
+      "glob": "15.0.3",
+      "minimatch": "11.0.12",
+      "picomatch": "4.0.7",
+      "lodash": "4.18.1",
+      "yaml": "2.9.1",
+      "postcss-selector-parser": "7.2.1"
+    }
   }
 }
