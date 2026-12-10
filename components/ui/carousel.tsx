@@ -111,12 +111,14 @@ const Carousel = React.forwardRef<
         return
       }
 
-      onSelect(api)
       api.on("reInit", onSelect)
       api.on("select", onSelect)
+      const frame = requestAnimationFrame(() => onSelect(api))
 
       return () => {
-        api?.off("select", onSelect)
+        cancelAnimationFrame(frame)
+        api.off("select", onSelect)
+        api.off("reInit", onSelect)
       }
     }, [api, onSelect])
 
